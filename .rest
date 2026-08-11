@@ -1,0 +1,22 @@
+POST http://localhost:5000/users/signup
+Content-Type: application/json 
+
+{
+    "name": "João da Silva",
+    "email": "joao.silva@exemplo.com",
+    "password": "senha123"
+}
+
+###
+POST http://localhost:5000/users/login
+Content-Type: application/json
+
+{
+    "email": "joao.silva@exemplo.com",
+    "password": "senha123"
+}
+
+### Buscar perfil do usuário
+GET http://localhost:5000/users/profile/6a79e87ed10119aa645e7dcb
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2YTc5ZTg3ZWQxMDExOWFhNjQ1ZTdkY2IiLCJuYW1lIjoiSm_Do28gZGEgU2lsdmEiLCJlbWFpbCI6ImpvYW8uc2lsdmFAZXhlbXBsby5jb20iLCJpYXQiOjE3ODYzNzQzOTd9.zZCwo0euPIPcmxYKE2igFUAwTrfcZo6PXywdbnvljSU
+Content-Type: application/json
